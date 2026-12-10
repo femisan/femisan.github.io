@@ -136,6 +136,11 @@ figure figcaption{font-family:var(--mono);font-size:11.5px;color:var(--muted);ma
 }
 @media (max-width:560px){.skills,.steps{grid-template-columns:1fr}.pub{grid-template-columns:44px 1fr}.pub .pv{display:none}.crow{grid-template-columns:1fr}}
 
+.skills.first{margin-top:22px;gap:18px}
+.skills .am{color:var(--paper)}.skills .am h4{color:var(--amber)}
+.skills.first h4{font-size:13px;letter-spacing:.18em}
+.skills.first li{font-size:13.5px;padding:4px 0}
+#overview .stats{margin-top:24px}#overview .stat{padding:18px 22px}
 .case{padding:36px 0 44px}
 .case .proj{margin-top:18px}
 .case h2 small{display:block;font-family:var(--mono);font-weight:400;font-size:13px;color:var(--muted);letter-spacing:.04em;margin-top:8px}
@@ -183,6 +188,12 @@ figure figcaption{font-family:var(--mono);font-size:11.5px;color:var(--muted);ma
         <div class="stat"><div class="v am">99.5%</div><div class="l">同步成功率，旧版 App 是 92.5%</div></div>
         <div class="stat"><div class="v cy">−50%</div><div class="l">电路板成本，直接和工厂谈</div></div>
         <div class="stat"><div class="v am">2→9</div><div class="l">工程团队人数，都是我招的</div></div>
+      </div>
+      <div class="skills first">
+        <div><h4>科研</h4><ul><li>人体组织光学建模</li><li>计算电磁（COMSOL、MATLAB）</li><li>MRI 序列、TMS 线圈设计</li><li>和参考设备做对照验证</li></ul></div>
+        <div><h4>硬件</h4><ul><li>光电传感前端</li><li>温度与热流采集</li><li>NFC 无线充电、RF 匹配</li><li>Altium 电路设计、6 层 FPC</li></ul></div>
+        <div class="am"><h4>软件</h4><ul><li>BLE 协议与连接稳定性</li><li>C、Python、TypeScript</li><li>原生 iOS / Android</li><li>FastAPI、Vue、Capacitor</li><li>GitHub Actions 自动测试</li></ul></div>
+        <div class="am"><h4>量产</h4><ul><li>测试治具与烧录流程</li><li>技適、CE 认证，EMC 整改</li><li>直接对接电路板工厂</li><li>线上问题排查与固件修复</li></ul></div>
       </div>
     </section>
 
